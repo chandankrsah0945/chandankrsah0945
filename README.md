@@ -2,81 +2,85 @@
 
 **Full-Stack Developer | Cybersecurity Enthusiast | CSE Student (CUTM)**
 
-I build secure, practical web applications and enjoy solving real-world security problems.
-I’m currently looking for **internship / entry-level opportunities** where I can contribute to product engineering, web security, and backend development.
+I build secure, practical web applications and enjoy solving real-world security problems.  
+Currently seeking **internship / entry-level roles** in Software Engineering and Cybersecurity.
 
 ---
 
 ## 🚀 Professional Summary
-- 💻 Full-stack developer with hands-on experience in JavaScript/TypeScript, React, Node.js, Express, and Python.
-- 🔐 Cybersecurity-focused builder with interest in threat hunting, network security, and secure coding.
-- 🛠️ Comfortable with API design, authentication (JWT), databases, and cloud deployment.
-- 📈 Fast learner with strong ownership mindset and passion for building user-focused products.
+
+- 💻 Full-stack developer experienced in React, Node.js, Express, and Python.
+- 🔐 Security-focused builder with interest in SOC operations, threat detection, and secure coding.
+- 🛠️ Skilled in API design, authentication (JWT), databases, and cloud deployment.
+- 📈 Strong ownership mindset with hands-on project experience.
 
 ---
 
 ## 🧩 Highlight Project
-### SecureKeyChain — Password Management Tool
-A security-focused password management app designed for safe credential handling.
 
-**What I worked on:**
-- Built secure authentication and protected routes.
-- Implemented encrypted credential workflows and structured backend APIs.
-- Focused on usability + security best practices for real users.
+### 🔐 SecureKeyChain — Password Management Tool
 
-> If you are a recruiter or hiring manager, I’d be happy to share implementation details and roadmap plans.
+A security-focused password management application designed for safe credential handling.
+
+**Key Contributions:**
+- Implemented secure authentication & protected routes.
+- Designed structured REST APIs.
+- Applied password hashing and encryption practices.
+- Followed OWASP secure coding principles.
+
+> Recruiters: Implementation details and architecture overview available upon request.
 
 ---
 
 ## 🛠️ Core Skills
 
-### Languages
+### 💻 Programming
 C, Java, JavaScript, TypeScript, Python, Rust, SQL, Bash
 
-### Web & Backend
-React, Next.js, Node.js, Express.js, FastAPI, Flask, EJS, Bootstrap, Tailwind CSS
+### 🌐 Web & Backend
+React, Next.js, Node.js, Express.js, FastAPI, Flask, EJS, Tailwind CSS
 
-### Databases
+### 🗄️ Databases
 MongoDB, MySQL, PostgreSQL, SQLite, DynamoDB
 
-### Cloud, DevOps & Tools
-AWS, Vercel, Render, Docker, Kubernetes, Git, GitHub, Postman, Linux
+### ☁️ DevOps & Tools
+AWS, Docker, Kubernetes, Git, GitHub, Linux, Postman
 
-### Security & Forensics
-Wireshark, Splunk, Metasploit, MITRE ATT&CK, Incident Response, Digital Forensics basics
+### 🛡️ Security
+Wireshark, Splunk, Metasploit (Lab), MITRE ATT&CK, Incident Response Basics
 
 ---
 
-## 🎯 What I’m Looking For
-I’m actively seeking:
+## 🎯 Open To Opportunities
+
 - Full-Stack Developer Internship
 - Backend Developer Internship
-- Cybersecurity / Security Engineering Internship
-- Entry-level Software Engineer roles
+- Security Analyst Internship
+- Entry-Level Software Engineer
 
-I’m especially interested in teams building secure products, developer tools, SaaS platforms, and cloud-native applications.
+Interested in building secure SaaS products, cloud-native applications, and developer tools.
 
 ---
 
-## 🌐 Profiles & Contact
-- 📧 **Email:** [chandankusah820945@gmail.com](mailto:chandankusah820945@gmail.com)
-- 💼 **LinkedIn:** [chandan-kumar-sah-cybersecurity](https://linkedin.com/in/chandan-kumar-sah-cybersecurity)
-- 🧑‍💻 **GitHub:** [chandankrsah0945](https://github.com/chandankrsah0945)
-- ▶️ **YouTube (TechChip):** [@chandankrsah-2022](https://youtube.com/@chandankrsah-2022)
+## 🌐 Connect With Me
+
+- 📧 Email: chandankusah820945@gmail.com
+- 💼 LinkedIn: https://linkedin.com/in/chandan-kumar-sah-cybersecurity
+- 🧑‍💻 GitHub: https://github.com/chandankrsah0945
+- ▶️ YouTube (TechChip): https://youtube.com/@chandankrsah-2022
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-![Chandan's GitHub stats](https://github-readme-stats.vercel.app/api?username=chandankrsah0945&show_icons=true&theme=radical&hide_border=true&bg_color=00000000)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chandankrsah0945&layout=compact&theme=radical&hide_border=true&bg_color=00000000)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=chandankrsah0945&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandankrsah0945&layout=compact&theme=github_dark&hide_border=true" height="165">
+</p>
 
 ---
 
-## 🤝 Let’s Connect
-If your team is hiring for roles in software engineering or security, I’d love to connect and discuss how I can contribute.
+## 🤝 Let’s Collaborate
+
+If you're hiring for software engineering or cybersecurity roles,  
+I’d love to discuss how I can contribute to your team.
