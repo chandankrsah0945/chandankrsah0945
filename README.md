@@ -67,7 +67,7 @@ Interested in building secure SaaS products, cloud-native applications, and deve
 - 📧 Email: chandankusah820945@gmail.com
 - 💼 LinkedIn: https://linkedin.com/in/chandan-kumar-sah-cybersecurity
 - 🧑‍💻 GitHub: https://github.com/chandankrsah0945
-- ▶️ YouTube (TechChip): https://youtube.com/@chandankrsah-2022
+- ▶️ YouTube (TechChip): http://www.youtube.com/@tfzacademy
 
 ---
 
